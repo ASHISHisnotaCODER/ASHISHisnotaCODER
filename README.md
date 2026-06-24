@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=55&pause=1000&color=FFFFFF&center=true&vCenter=true&width=1000&lines=ASHISH + KUMAR" alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=55&pause=1000&color=FFFFFF&center=true&vCenter=true&width=1000&lines=ASHISH+KUMAR">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=55&pause=1000&color=1D212A&center=true&vCenter=true&width=1000&lines=ASHISH+KUMAR">
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=55&pause=1000&color=FFFFFF&center=true&vCenter=true&width=1000&lines=ASHISH+KUMAR" />
+</picture>
 
 
 
