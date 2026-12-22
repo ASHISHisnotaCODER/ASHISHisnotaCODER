@@ -26,7 +26,7 @@ Building intelligent systems that combine software, electronics, automation, and
 <img src="https://img.shields.io/badge/Portfolio-39FF14?style=for-the-badge"/>
 </a>
 
-<a href="mailto:ashishx04@gmail.com">
+<a href="mailto:ashishxofficial.me@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
