@@ -41,11 +41,13 @@
 | **📚 Smart Exam Dashboard** | Web / Productivity | Transforms syllabus and exam schedules into personalized study plans with progress tracking, exam countdowns, and performance analytics. |
 | **💼 Job Portal Platform** | Full-Stack Web | Recruitment platform connecting job seekers and recruiters with streamlined workflows and user-friendly interfaces. |
 
-**🧰 Complete Toolkit**
-- **Languages:** Python, C++, C
-- **Web:** HTML5, CSS3, JavaScript, Flask
-- **Platforms:** Git, GitHub, VS Code
-- **Engineering:** MATLAB, KiCad, AutoCAD Electrical, Power System Analysis, Embedded Systems Fundamentals
+**🧰 Complete Toolkit (Synced from Portfolio)**
+- **Electrical Engineering:** Embedded systems, Circuit analysis, Power systems, Control systems, Electrical machines, Machine design
+- **Software:** KiCad, AutoCAD Electrical, MATLAB, Simulink, Blender, Canva, Adobe Express
+- **ML & Data:** Machine learning, scikit-learn, NumPy, pandas, OpenCV
+- **Programming Languages:** Python, JavaScript
+- **Web Development:** HTML, CSS, React, Streamlit
+- **Tools:** GitHub, MS Office, Tableau, Jupyter
 
 </details>
 
@@ -80,7 +82,30 @@
 
 <img width="100%" src="./assets/divider.svg" alt=""/>
 
-<!-- FOOTER MOTTO BANNER -->
-<img width="100%" src="./assets/footer-quote.svg" alt="Build. Learn. Lead. Repeat. — Ashish Kumar"/>
+<!-- RICH FOOTER: Vision, Long-Term Goal, Connect & Motto -->
+<img width="100%" src="./assets/footer-quote.svg" alt="Vision, Long-Term Goal, Connect With Me and Build. Learn. Lead. Repeat. — Ashish Kumar"/>
+
+<br/><br/>
+
+<!-- CLICKABLE FOOTER CONNECT BAR & LIVE PROFILE VIEWS -->
+<p align="center">
+  <a href="mailto:ashishx04@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-B8FF2E?style=flat-square&logo=gmail&logoColor=081104" alt="Email Me"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ashish-kumar-642aa1242/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A0F08?style=flat-square&logo=linkedin&logoColor=B8FF2E" alt="LinkedIn"/>
+  </a>
+  <a href="https://ashishkumarx.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0A0F08?style=flat-square&logo=vercel&logoColor=B8FF2E" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/ASHISHisnotaCODER?tab=followers">
+    <img src="https://img.shields.io/badge/Follow_on_GitHub-0A0F08?style=flat-square&logo=github&logoColor=B8FF2E" alt="Follow on GitHub"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ASHISHisnotaCODER&style=flat-square&color=6FD400&labelColor=0A0F08&label=PROFILE+VIEWS" alt="Profile Views"/>
+</p>
+
+<p align="center">
+  <sub>Thanks for stopping by! If a project sparked an idea, let's build something impactful together.</sub>
+</p>
 
 </div>
