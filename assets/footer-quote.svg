@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-labelledby="footTitle">
+  <title id="footTitle">Build. Learn. Lead. Repeat. — Ashish Kumar</title>
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0806"/>
+      <stop offset="100%" stop-color="#080605"/>
+    </linearGradient>
+    <radialGradient id="fGlow" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#FF8824" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#9A3E08" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070605" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fGoldText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFE6AE"/>
+      <stop offset="50%" stop-color="#F6BE5B"/>
+      <stop offset="100%" stop-color="#FF9429"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="900" height="132" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect width="900" height="132" rx="22" fill="url(#fBg)"/>
+    <rect width="900" height="132" fill="url(#fGlow)"/>
+    <rect x="0.75" y="0.75" width="898.5" height="130.5" rx="21.25" fill="none" stroke="#F6BE5B" stroke-opacity="0.18" stroke-width="1.5"/>
+
+    <!-- Subtle Continuous Flowing Wave -->
+    <path d="M-20 104 C 140 42, 290 124, 450 86 C 610 48, 760 122, 920 68" fill="none" stroke="#F6BE5B" stroke-opacity="0.09" stroke-width="1.4"/>
+
+    <!-- Motto -->
+    <text x="450" y="64" text-anchor="middle"
+          font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif"
+          font-size="30" font-weight="800" letter-spacing="0.4" fill="url(#fGoldText)">"Build. Learn. Lead. Repeat."</text>
+
+    <!-- Subline -->
+    <text x="450" y="96" text-anchor="middle"
+          font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif"
+          font-size="12.5" font-weight="500" letter-spacing="1.4" fill="#CFC4B6">
+      ASHISH KUMAR  <tspan fill="#F6BE5B">•</tspan>  B.TECH EE (2023–2027)  <tspan fill="#F6BE5B">•</tspan>  NCC AIR WING CADET
+    </text>
+  </g>
+</svg>

@@ -1,223 +1,86 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ashish-dark.gif">
-  <img alt="ASHISH KUMAR" width="1000" src="./assets/ashish-light.gif">
-</picture>
+<!-- HERO ABOUT ME CARD -->
+<img width="100%" src="./assets/profile-card.svg" alt="Ashish Kumar — Electrical Engineering Student, AI Builder, Embedded Systems Learner & NCC Air Wing Cadet"/>
 
+<br/><br/>
 
-
-### Electrical Engineering Student | AI Builder | Embedded Systems Learner | NCC Air Wing Cadet
-
+<!-- CLICKABLE ACTION BADGES -->
 <p align="center">
-Building intelligent systems that combine software, electronics, automation, and real-world impact.
+  <a href="https://github.com/ASHISHisnotaCODER">
+    <img src="https://img.shields.io/badge/GitHub-ASHISHisnotaCODER-F6BE5B?style=for-the-badge&logo=github&logoColor=F6BE5B&labelColor=120E0A" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ashish-kumar-642aa1242/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-F6BE5B?style=for-the-badge&logo=linkedin&logoColor=F6BE5B&labelColor=120E0A" alt="LinkedIn"/>
+  </a>
+  <a href="https://ashishkumarx.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-FF8A2B?style=for-the-badge&logo=vercel&logoColor=FF8A2B&labelColor=120E0A" alt="Portfolio"/>
+  </a>
+  <a href="mailto:ashishx04@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ashishx04%40gmail.com-F6BE5B?style=for-the-badge&logo=gmail&logoColor=F6BE5B&labelColor=120E0A" alt="Email"/>
+  </a>
 </p>
 
-<p align="center">
-<a href="https://github.com/ASHISHisnotaCODER">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
-<a href="https://www.linkedin.com/in/ashish-kumar-642aa1242/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://ashishkumarx.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-39FF14?style=for-the-badge"/>
-</a>
-
-<a href="mailto:ashishx04@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
+<!-- FEATURED PROJECTS SHOWCASE -->
+<img width="100%" src="./assets/projects-showcase.svg" alt="Featured Projects — PASHU MITRA AI, Crop Recommendation Prediction System, Smart Room Occupancy Prediction System, Smart Exam Dashboard, Job Portal Platform"/>
 
 </div>
 
----
-
-# 🚀 About Me
-
-🎓 B.Tech in Electrical Engineering (2023–2027)
-
-🏫 Netaji Subhash Engineering College
-
-✈️ NCC Air Wing Cadet
-
-💡 Passionate about Artificial Intelligence, Embedded Systems, Software Development, Automation, and Power Systems
-
-🔭 Currently building projects that combine Machine Learning, Electronics, and Real-World Applications
-
-🌱 Constantly learning and improving through projects, research, and experimentation
-
-🎯 Long-Term Goal:
-Build impactful technology products and startups that solve large-scale real-world problems.
-
----
-
-# 🛠️ Tech Stack
-
-## Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,c" />
-</p>
-
-## Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,flask" />
-</p>
-
-## Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-## Engineering Tools
-
-* MATLAB
-* KiCad
-* AutoCAD Electrical
-* Power System Analysis
-* Embedded Systems Fundamentals
-
----
-
-# 🚀 Featured Projects
-
-## 🐄 PASHU MITRA AI
-
-AI-powered cattle recognition and livestock management system designed to assist farmers through intelligent animal identification and monitoring.
-
----
-
-## 🌾 Crop Recommendation Prediction System
-
-Machine Learning-based agricultural recommendation platform trained on 2000+ records.
-
-### Features
-
-* Environmental parameter analysis
-* Crop suitability prediction
-* Data preprocessing and visualization
-* Interactive prediction interface
-
----
-
-## 🏠 Smart Room Occupancy Prediction System
-
-Predictive occupancy analysis system built using environmental and power consumption data.
-
-### Features
-
-* Occupancy prediction
-* Real-time monitoring
-* Data-driven analytics
-* Machine Learning workflow
-
----
-
-## 📚 Smart Exam Dashboard
-
-Student productivity platform that transforms syllabus and exam schedules into personalized study plans and progress dashboards.
-
-### Features
-
-* Study planning
-* Progress tracking
-* Exam countdown
-* Performance analytics
-
----
-
-## 💼 Job Portal Platform
-
-A recruitment platform connecting job seekers and recruiters with streamlined workflows and user-friendly interfaces.
-
----
-
-# 📖 Currently Learning
-
-* Data Structures & Algorithms
-* Machine Learning
-* Embedded Systems
-* PCB Design using KiCad
-* Power System Engineering
-* Software Architecture
-* Startup Building & Product Development
-
----
-
-# ✈️ NCC Air Wing
-
-Being an NCC Air Wing Cadet has helped me develop:
-
-✅ Leadership
-
-✅ Discipline
-
-✅ Team Management
-
-✅ Event Coordination
-
-✅ Operational Planning
-
-✅ Communication Skills
-
-These experiences complement my technical journey and help me grow as a future engineer and leader.
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ASHISHisnotaCODER&show_icons=true&theme=chartreuse-dark&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHISHisnotaCODER&layout=compact&theme=chartreuse-dark"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=ASHISHisnotaCODER&theme=chartreuse-dark"/>
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
-</p>
-
----
-
-# 🌟 Vision
-
-> I believe the future belongs to engineers who can bridge the gap between software, electronics, artificial intelligence, and real-world problems.
->
-> My mission is to build impactful technologies that improve lives and create meaningful change at scale.
-
----
-
-# 📫 Connect With Me
-
-📧 Email: ashishx04@gmail.com
-
-💼 LinkedIn: https://www.linkedin.com/in/ashish-kumar-642aa1242/
-
-🌐 Portfolio: https://ashishkumarx.vercel.app/
-
----
+<details>
+<summary><b>📂 View full project details &amp; tech breakdown</b></summary>
+
+<br/>
+
+| Project | Domain | Highlights |
+| :--- | :--- | :--- |
+| **🐄 PASHU MITRA AI** | AI / Computer Vision | AI-powered cattle recognition and livestock management system designed to assist farmers through intelligent animal identification and monitoring. |
+| **🌾 Crop Recommendation Prediction System** | Machine Learning | Trained on **2,000+ records** with environmental parameter analysis, crop suitability prediction, data preprocessing/visualization, and an interactive prediction interface. |
+| **🏠 Smart Room Occupancy Prediction System** | IoT / Machine Learning | Predictive occupancy analysis built using environmental and power consumption data with real-time monitoring, analytics, and an ML workflow. |
+| **📚 Smart Exam Dashboard** | Web / Productivity | Transforms syllabus and exam schedules into personalized study plans with progress tracking, exam countdowns, and performance analytics. |
+| **💼 Job Portal Platform** | Full-Stack Web | Recruitment platform connecting job seekers and recruiters with streamlined workflows and user-friendly interfaces. |
+
+**🧰 Complete Toolkit**
+- **Languages:** Python, C++, C
+- **Web:** HTML5, CSS3, JavaScript, Flask
+- **Platforms:** Git, GitHub, VS Code
+- **Engineering:** MATLAB, KiCad, AutoCAD Electrical, Power System Analysis, Embedded Systems Fundamentals
+
+</details>
 
 <div align="center">
 
-### ⚡ "Build. Learn. Lead. Repeat."
+<img width="100%" src="./assets/divider.svg" alt=""/>
+
+<!-- NCC AIR WING BANNER -->
+<img width="100%" src="./assets/ncc-banner.svg" alt="NCC Air Wing Cadet — Leadership, Discipline, Team Management, Event Coordination, Operational Planning, Communication"/>
+
+<img width="100%" src="./assets/divider.svg" alt=""/>
+
+<!-- GITHUB ANALYTICS -->
+<h3><img src="https://img.shields.io/badge/%E2%9A%A1_GITHUB_TELEMETRY-F6BE5B?style=flat-square&labelColor=120E0A" alt="GitHub Telemetry"/></h3>
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ASHISHisnotaCODER&show_icons=true&count_private=true&bg_color=0A0806&border_color=6E5124&title_color=F6BE5B&text_color=EDE4D8&icon_color=FF8A2B&ring_color=F6BE5B&border_radius=14" alt="Ashish's GitHub Stats"/>
+  &nbsp;
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHISHisnotaCODER&layout=compact&bg_color=0A0806&border_color=6E5124&title_color=F6BE5B&text_color=EDE4D8&border_radius=14" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ASHISHisnotaCODER&background=0A0806&border=6E5124&border_radius=14&stroke=2D2212&ring=F6BE5B&fire=FF8A2B&currStreakNum=FFFFFF&sideNums=EDE4D8&currStreakLabel=F6BE5B&sideLabels=CFC4B6&dates=9E9285" alt="GitHub Streak"/>
+</p>
+
+<br/>
+
+<!-- CONTRIBUTION SNAKE -->
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+</p>
+
+<img width="100%" src="./assets/divider.svg" alt=""/>
+
+<!-- FOOTER MOTTO BANNER -->
+<img width="100%" src="./assets/footer-quote.svg" alt="Build. Learn. Lead. Repeat. — Ashish Kumar"/>
 
 </div>
-"# ASHISHisnotaCODER" 
