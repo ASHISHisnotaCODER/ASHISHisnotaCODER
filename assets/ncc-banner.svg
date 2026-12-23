@@ -3,17 +3,17 @@
   <desc id="nccDesc">Core skills developed as an NCC Air Wing Cadet: Leadership, Discipline, Team Management, Event Coordination, Operational Planning, and Communication.</desc>
   <defs>
     <linearGradient id="nBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0D0906"/>
-      <stop offset="100%" stop-color="#070605"/>
+      <stop offset="0%" stop-color="#070B06"/>
+      <stop offset="100%" stop-color="#040604"/>
     </linearGradient>
     <radialGradient id="nGlow" cx="88%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#FF8824" stop-opacity="0.28"/>
-      <stop offset="55%" stop-color="#9A3E08" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#070605" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#9BFF00" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#3E8A00" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#040604" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="nGold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FCD174"/>
-      <stop offset="100%" stop-color="#E79E36"/>
+    <linearGradient id="nLime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DCFF7A"/>
+      <stop offset="100%" stop-color="#6FD400"/>
     </linearGradient>
     <clipPath id="nClip">
       <rect width="900" height="184" rx="22"/>
@@ -23,43 +23,42 @@
   <g clip-path="url(#nClip)">
     <rect width="900" height="184" rx="22" fill="url(#nBg)"/>
     <rect width="900" height="184" fill="url(#nGlow)"/>
-    <rect x="0.75" y="0.75" width="898.5" height="182.5" rx="21.25" fill="none" stroke="#F6BE5B" stroke-opacity="0.18" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="898.5" height="182.5" rx="21.25" fill="none" stroke="#A6FF00" stroke-opacity="0.22" stroke-width="1.5"/>
 
     <!-- Left Emblem Badge -->
     <g transform="translate(88 76)">
-      <circle cx="0" cy="0" r="34" fill="#1A120A" stroke="#F6BE5B" stroke-opacity="0.55" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="34" fill="#0F180C" stroke="#B8FF2E" stroke-opacity="0.58" stroke-width="1.4"/>
       <path d="M0 -18 L5 -4 L20 6 L20 11 L5 6 L4 14 L9 18 L9 20 L0 18 L-9 20 L-9 18 L-4 14 L-5 6 L-20 11 L-20 6 L-5 -4 Z"
-            fill="url(#nGold)" transform="scale(0.86)"/>
+            fill="url(#nLime)" transform="scale(0.86)"/>
     </g>
 
     <!-- Title & Subtitle -->
     <text x="144" y="66"
           font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif"
-          font-size="22" font-weight="800" fill="#FFFFFF">NCC <tspan fill="#F6BE5B">Air Wing</tspan> Cadet</text>
+          font-size="22" font-weight="800" fill="#FFFFFF">NCC <tspan fill="#B8FF2E">Air Wing</tspan> Cadet</text>
     <text x="144" y="92"
           font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif"
-          font-size="13.5" fill="#C4B8AA">Experiences that complement my engineering journey — shaping discipline, clarity, and execution under pressure.</text>
+          font-size="13.5" fill="#B2C4AE">Experiences that complement my engineering journey — shaping discipline, clarity, and execution under pressure.</text>
 
-    <!-- 6 Gold-Bordered Trait Pills -->
+    <!-- 6 Electric Lime Trait Pills -->
     <g transform="translate(48 124)" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
-      <!-- Row of 6 pills spanning 804px -->
-      <rect x="0" y="0" width="114" height="32" rx="16" fill="#F6BE5B" fill-opacity="0.12" stroke="#F6BE5B" stroke-opacity="0.42" stroke-width="1"/>
-      <text x="57" y="20" fill="#F7D58B">Leadership</text>
+      <rect x="0" y="0" width="114" height="32" rx="16" fill="#A6FF00" fill-opacity="0.11" stroke="#B8FF2E" stroke-opacity="0.44" stroke-width="1"/>
+      <text x="57" y="20" fill="#D5FF7A">Leadership</text>
 
-      <rect x="126" y="0" width="108" height="32" rx="16" fill="#F6BE5B" fill-opacity="0.12" stroke="#F6BE5B" stroke-opacity="0.42" stroke-width="1"/>
-      <text x="180" y="20" fill="#F7D58B">Discipline</text>
+      <rect x="126" y="0" width="108" height="32" rx="16" fill="#A6FF00" fill-opacity="0.11" stroke="#B8FF2E" stroke-opacity="0.44" stroke-width="1"/>
+      <text x="180" y="20" fill="#D5FF7A">Discipline</text>
 
-      <rect x="246" y="0" width="142" height="32" rx="16" fill="#F6BE5B" fill-opacity="0.12" stroke="#F6BE5B" stroke-opacity="0.42" stroke-width="1"/>
-      <text x="317" y="20" fill="#F7D58B">Team Management</text>
+      <rect x="246" y="0" width="142" height="32" rx="16" fill="#A6FF00" fill-opacity="0.11" stroke="#B8FF2E" stroke-opacity="0.44" stroke-width="1"/>
+      <text x="317" y="20" fill="#D5FF7A">Team Management</text>
 
-      <rect x="400" y="0" width="142" height="32" rx="16" fill="#F6BE5B" fill-opacity="0.12" stroke="#F6BE5B" stroke-opacity="0.42" stroke-width="1"/>
-      <text x="471" y="20" fill="#F7D58B">Event Coordination</text>
+      <rect x="400" y="0" width="142" height="32" rx="16" fill="#A6FF00" fill-opacity="0.11" stroke="#B8FF2E" stroke-opacity="0.44" stroke-width="1"/>
+      <text x="471" y="20" fill="#D5FF7A">Event Coordination</text>
 
-      <rect x="554" y="0" width="128" height="32" rx="16" fill="#F6BE5B" fill-opacity="0.12" stroke="#F6BE5B" stroke-opacity="0.42" stroke-width="1"/>
-      <text x="618" y="20" fill="#F7D58B">Ops Planning</text>
+      <rect x="554" y="0" width="128" height="32" rx="16" fill="#A6FF00" fill-opacity="0.11" stroke="#B8FF2E" stroke-opacity="0.44" stroke-width="1"/>
+      <text x="618" y="20" fill="#D5FF7A">Ops Planning</text>
 
-      <rect x="694" y="0" width="110" height="32" rx="16" fill="#F6BE5B" fill-opacity="0.12" stroke="#F6BE5B" stroke-opacity="0.42" stroke-width="1"/>
-      <text x="749" y="20" fill="#F7D58B">Communication</text>
+      <rect x="694" y="0" width="110" height="32" rx="16" fill="#A6FF00" fill-opacity="0.11" stroke="#B8FF2E" stroke-opacity="0.44" stroke-width="1"/>
+      <text x="749" y="20" fill="#D5FF7A">Communication</text>
     </g>
   </g>
 </svg>

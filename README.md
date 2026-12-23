@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- HERO ABOUT ME CARD -->
+<!-- HERO PROFILE CARD (Glowing Electric Lime + Animated Particle Name) -->
 <img width="100%" src="./assets/profile-card.svg" alt="Ashish Kumar — Electrical Engineering Student, AI Builder, Embedded Systems Learner & NCC Air Wing Cadet"/>
 
 <br/><br/>
@@ -8,16 +8,16 @@
 <!-- CLICKABLE ACTION BADGES -->
 <p align="center">
   <a href="https://github.com/ASHISHisnotaCODER">
-    <img src="https://img.shields.io/badge/GitHub-ASHISHisnotaCODER-F6BE5B?style=for-the-badge&logo=github&logoColor=F6BE5B&labelColor=120E0A" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-ASHISHisnotaCODER-B8FF2E?style=for-the-badge&logo=github&logoColor=B8FF2E&labelColor=0A0F08" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/ashish-kumar-642aa1242/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-F6BE5B?style=for-the-badge&logo=linkedin&logoColor=F6BE5B&labelColor=120E0A" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-B8FF2E?style=for-the-badge&logo=linkedin&logoColor=B8FF2E&labelColor=0A0F08" alt="LinkedIn"/>
   </a>
   <a href="https://ashishkumarx.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-FF8A2B?style=for-the-badge&logo=vercel&logoColor=FF8A2B&labelColor=120E0A" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-9BFF00?style=for-the-badge&logo=vercel&logoColor=9BFF00&labelColor=0A0F08" alt="Portfolio"/>
   </a>
   <a href="mailto:ashishx04@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ashishx04%40gmail.com-F6BE5B?style=for-the-badge&logo=gmail&logoColor=F6BE5B&labelColor=120E0A" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-ashishx04%40gmail.com-B8FF2E?style=for-the-badge&logo=gmail&logoColor=B8FF2E&labelColor=0A0F08" alt="Email"/>
   </a>
 </p>
 
@@ -59,16 +59,16 @@
 <img width="100%" src="./assets/divider.svg" alt=""/>
 
 <!-- GITHUB ANALYTICS -->
-<h3><img src="https://img.shields.io/badge/%E2%9A%A1_GITHUB_TELEMETRY-F6BE5B?style=flat-square&labelColor=120E0A" alt="GitHub Telemetry"/></h3>
+<h3><img src="https://img.shields.io/badge/%E2%9A%A1_GITHUB_TELEMETRY-B8FF2E?style=flat-square&labelColor=0A0F08" alt="GitHub Telemetry"/></h3>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ASHISHisnotaCODER&show_icons=true&count_private=true&bg_color=0A0806&border_color=6E5124&title_color=F6BE5B&text_color=EDE4D8&icon_color=FF8A2B&ring_color=F6BE5B&border_radius=14" alt="Ashish's GitHub Stats"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ASHISHisnotaCODER&show_icons=true&count_private=true&bg_color=060906&border_color=3F6B12&title_color=B8FF2E&text_color=ECFFEA&icon_color=9BFF00&ring_color=B8FF2E&border_radius=14" alt="Ashish's GitHub Stats"/>
   &nbsp;
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHISHisnotaCODER&layout=compact&bg_color=0A0806&border_color=6E5124&title_color=F6BE5B&text_color=EDE4D8&border_radius=14" alt="Top Languages"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHISHisnotaCODER&layout=compact&bg_color=060906&border_color=3F6B12&title_color=B8FF2E&text_color=ECFFEA&border_radius=14" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ASHISHisnotaCODER&background=0A0806&border=6E5124&border_radius=14&stroke=2D2212&ring=F6BE5B&fire=FF8A2B&currStreakNum=FFFFFF&sideNums=EDE4D8&currStreakLabel=F6BE5B&sideLabels=CFC4B6&dates=9E9285" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=ASHISHisnotaCODER&background=060906&border=3F6B12&border_radius=14&stroke=1C300A&ring=B8FF2E&fire=9BFF00&currStreakNum=FFFFFF&sideNums=ECFFEA&currStreakLabel=B8FF2E&sideLabels=B2C4AE&dates=7D9178" alt="GitHub Streak"/>
 </p>
 
 <br/>
